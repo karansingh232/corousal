@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10 Dirty Boxing Techniques</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#000;
+  font-family:Arial, sans-serif;
+}
+
+.carousel-container{
+  max-width:1100px;
+  height:550px;
+  margin:60px auto;
+  position:relative;
+  overflow:hidden;
+  border-radius:20px;
+}
+
+.carousel{
+  display:flex;
+  height:100%;
+  transition:transform 0.6s ease-in-out;
+}
+
+.slide{
+  min-width:100%;
+  height:100%;
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+}
+
+.overlay{
+  background:rgba(0,0,0,0.65);
+  padding:50px;
+  border-radius:15px;
+  text-align:center;
+  color:#fff;
+  max-width:80%;
+}
+
+.overlay h2{
+  font-size:36px;
+  color:#ff3c00;
+  margin-bottom:20px;
+}
+
+.overlay p{
+  font-size:22px;
+  line-height:1.6;
+}
+
+.nav-btn{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  background:rgba(255,60,0,0.8);
+  border:none;
+  color:#fff;
+  font-size:24px;
+  padding:14px 20px;
+  cursor:pointer;
+  border-radius:10px;
+}
+
+.prev{ left:20px; }
+.next{ right:20px; }
+
+.nav-btn:hover{
+  background:#ff3c00;
+}
+
+.dots{
+  text-align:center;
+  margin-top:20px;
+}
+
+.dot{
+  height:12px;
+  width:12px;
+  margin:6px;
+  background:#555;
+  border-radius:50%;
+  display:inline-block;
+  cursor:pointer;
+}
+
+.active-dot{
+  background:#ff3c00;
+}
+
+@media(max-width:768px){
+  .carousel-container{ height:420px; }
+  .overlay h2{ font-size:24px; }
+  .overlay p{ font-size:18px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="carousel-container">
+<div class="carousel" id="carousel">
+
+<!-- SLIDE 1 -->
+<div class="slide" style="background-image:url('src/1.JPG');">
+<div class="overlay">
+<h2>10 DIRTY BOXING TECHNIQUES 🥊</h2>
+<p>Sneaky tricks that give fighters the edge</p>
+</div>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="slide" style="background-image:url('src/s1.JPG');">
+<div class="overlay">
+<h2>The Smartest Fighters</h2>
+<p>Don’t just punch harder…<br>They fight smarter.</p>
+</div>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="slide" style="background-image:url('src/s2.JPG');">
+<div class="overlay">
+<h2>1. Clinch to Reset</h2>
+<p>When pressure builds, clinch.<br>Break rhythm. Regain control.</p>
+</div>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="slide" style="background-image:url('src/s3.png');">
+<div class="overlay">
+<h2>2. Fake with Head Movement</h2>
+<p>Slip left. Attack right.<br>Make them punch air.</p>
+</div>
+</div>
+
+<!-- SLIDE 5 -->
+<div class="slide" style="background-image:url('src/s4.JPG');">
+<div class="overlay">
+<h2>3. Shoulder Roll Counter</h2>
+<p>Absorb the punch.<br>Fire back instantly.</p>
+</div>
+</div>
+
+<!-- SLIDE 6 -->
+<div class="slide" style="background-image:url('src/s5.jpg');">
+<div class="overlay">
+<h2>4. Trap & Counter</h2>
+<p>Control their hands.<br>Explode with a short combo.</p>
+</div>
+</div>
+
+<!-- SLIDE 7 -->
+<div class="slide" style="background-image:url('src/s6.JPG');">
+<div class="overlay">
+<h2>5. Body → Head Setup</h2>
+<p>Attack the body first.<br>Open the guard upstairs.</p>
+</div>
+</div>
+
+<!-- SLIDE 8 -->
+<div class="slide" style="background-image:url('src/s7.PNG');">
+<div class="overlay">
+<h2>6. Low Shot Distraction</h2>
+<p>Touch low.<br>Strike high.</p>
+</div>
+</div>
+
+<!-- SLIDE 9 -->
+<div class="slide" style="background-image:url('src/s8.png');">
+<div class="overlay">
+<h2>7. Step Back & Explode</h2>
+<p>Create space.<br>Come back fast.</p>
+</div>
+</div>
+
+<!-- SLIDE 10 -->
+<div class="slide" style="background-image:url('src/s9.png');">
+<div class="overlay">
+<h2>8. Fake Jab → Uppercut</h2>
+<p>Show the jab.<br>Sneak the power shot.</p>
+</div>
+</div>
+
+<!-- SLIDE 11 -->
+<div class="slide" style="background-image:url('src/s11.JPG');">
+<div class="overlay">
+<h2>9. Inside Forearm Block</h2>
+<p>Stay tight.<br>Deflect and respond.</p>
+</div>
+</div>
+
+<!-- SLIDE 12 -->
+<div class="slide" style="background-image:url('src/s12.jpg');">
+<div class="overlay">
+<h2>10. Master the Timing</h2>
+<p>It’s not about being dirty…<br>It’s about being smart.</p>
+</div>
+</div>
+
+<!-- SLIDE 13 -->
+<div class="slide" style="background-image:url('src/s13.JPG');">
+<div class="overlay">
+<h2>Want to See It in Action?</h2>
+<p>🎥 Watch the full breakdown on YouTube<br>Link in bio.</p>
+</div>
+</div>
+
+</div>
+
+<button class="nav-btn prev" onclick="moveSlide(-1)">❮</button>
+<button class="nav-btn next" onclick="moveSlide(1)">❯</button>
+</div>
+
+<div class="dots" id="dots"></div>
+
+<script>
+const carousel = document.getElementById("carousel");
+const slides = document.querySelectorAll(".slide");
+const dotsContainer = document.getElementById("dots");
+let index = 0;
+
+function updateCarousel(){
+  carousel.style.transform = `translateX(-${index * 100}%)`;
+  document.querySelectorAll(".dot").forEach(dot=>dot.classList.remove("active-dot"));
+  document.querySelectorAll(".dot")[index].classList.add("active-dot");
+}
+
+function moveSlide(step){
+  index += step;
+  if(index >= slides.length) index = 0;
+  if(index < 0) index = slides.length - 1;
+  updateCarousel();
+}
+
+slides.forEach((_,i)=>{
+  const dot = document.createElement("span");
+  dot.classList.add("dot");
+  dot.addEventListener("click", ()=>{
+    index = i;
+    updateCarousel();
+  });
+  dotsContainer.appendChild(dot);
+});
+
+updateCarousel();
+
+setInterval(()=>{
+  moveSlide(1);
+},5000);
+</script>
+
+</body>
+</html>
